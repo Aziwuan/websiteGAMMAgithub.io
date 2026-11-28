@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GAMMA — образовательный центр">
+<meta name="theme-color" content="#0b0b0b">
+<title>GAMMA — Центр образования</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header id="header">
+<nav class="nav-container">
+<a href="#top" class="logo">GAMMA</a>
+
+<div class="desktop-menu">
+<a href="#programs">Программы</a>
+<a href="#format">Формат</a>
+<a href="#teachers">Преподаватели</a>
+<a href="#results">Результаты</a>
+<a href="#schedule">Расписание</a>
+<a href="#contacts">Контакты</a>
+</div>
+
+<div class="header-buttons">
+<button id="langToggle"></button>
+<button id="themeToggle">☾</button>
+<a href="#signup" class="yellow-btn">Записаться</a>
+<button id="burger">☰</button>
+</div>
+</nav>
+
+<div id="mobile" class="mobile-menu hidden">
+<a href="#programs">Программы</a>
+<a href="#format">Формат</a>
+<a href="#teachers">Преподаватели</a>
+<a href="#results">Результаты</a>
+<a href="#schedule">Расписание</a>
+<a href="#contacts">Контакты</a>
+<a href="#signup">Записаться</a>
+</div>
+</header>
+
+<main id="top">
+
+<!-- ГЛАВНЫЙ ЭКРАН -->
+<section class="hero">
+<img src="fon.jpeg" alt="GAMMA" class="hero-image">
+<div class="overlay"></div>
+
+<div class="hero-content reveal">
+<p class="eyebrow">ЦЕНТР ОБРАЗОВАНИЯ</p>
+
+<h1 class="ff">
+Учись.<br>
+<span>Расти. Достигай.</span>
+</h1>
+
+<p class="hero-description">
+Современное образование для тех, кто хочет развивать знания,
+навыки и уверенность в будущем.
+</p>
+
+<div class="hero-buttons">
+<a href="#programs" class="yellow-btn">Наши программы</a>
+<a href="#signup" class="outline-btn">Бесплатный пробный урок</a>
+</div>
+
+<div class="statistics">
+<div><b>100+</b><p>Учеников</p></div>
+<div><b>3</b><p>Направления</p></div>
+<div><b>24/7</b><p>Поддержка</p></div>
+<div><b>GAMMA</b><p>Наша команда</p></div>
+</div>
+</div>
+</section>
+
+<!-- БАГЫТТАР -->
+<section id="programs" class="section">
+<div class="section-title reveal">
+<p class="eyebrow">НАПРАВЛЕНИЯ</p>
+<h2 class="ff">Выберите свою программу</h2>
+<p>Практическое обучение с поддержкой преподавателей.</p>
+</div>
+
+<div class="cards">
+
+<article class="card reveal">
+<img src="pod.jpg" alt="Подготовка к ОРТ">
+<div class="card-content">
+<span class="tag">Популярное</span>
+<h3>Подготовка к ОРТ / ЖРТ</h3>
+<p>Системная подготовка, практика и разбор сложных тем.</p>
+<ul>
+<li>Индивидуальный план</li>
+<li>Практические задания</li>
+<li>Контроль прогресса</li>
+<li>Поддержка преподавателя</li>
+</ul>
+<p><b>Длительность:</b> 3–9 месяцев</p>
+<a href="#signup" class="yellow-btn">Записаться</a>
+</div>
+</article>
+
+<article class="card reveal">
+<img src="yaz.jpg" alt="Иностранные языки">
+<div class="card-content">
+<span class="tag">Языки</span>
+<h3>Иностранные языки</h3>
+<p>Разговорная практика, грамматика и развитие навыков.</p>
+<ul>
+<li>Групповые занятия</li>
+<li>Разговорная практика</li>
+<li>Определение уровня</li>
+<li>Офлайн обучение</li>
+<li>Онлайн обучение</li>
+</ul>
+<p><b>Длительность:</b> 2–4 месяца</p>
+<a href="#signup" class="yellow-btn">Записаться</a>
+</div>
+</article>
+
+<article class="card reveal">
+<img src="dop.jpg" alt="Дополнительное образование">
+<div class="card-content">
+<span class="tag">Навыки</span>
+<h3>Дополнительное образование</h3>
+<p>Развитие современных навыков и новых возможностей.</p>
+<ul>
+<li>Практические занятия</li>
+<li>Актуальные материалы</li>
+<li>Проектные задания</li>
+<li>Обратная связь</li>
+</ul>
+<p><b>Длительность:</b> Индивидуально</p>
+<a href="#signup" class="yellow-btn">Подробнее</a>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- ФОРМАТ -->
+<section id="format" class="section soft-section">
+<div class="section-title">
+<p class="eyebrow">ФОРМАТ</p>
+<h2 class="ff">Учитесь так, как удобно вам</h2>
+</div>
+
+<div class="format-card">
+<div class="format-icon">🏫</div>
+<h3>Офлайн обучение</h3>
+<p>Живое общение с преподавателем и полноценная учебная атмосфера.</p>
+<ul>
+<li>Занятия в центре</li>
+<li>Живое общение</li>
+<li>Работа в группе</li>
+</ul>
+</div>
+
+<div class="format-card">
+<div class="format-icon">🏫</div>
+<h3>Онлайн обучение</h3>
+<p>Твои возможности не ограничены расстояниями! </p>
+<ul>
+<li>Учись из любой точки мира</li>
+<li>Развивай свои способности.</li>
+<li>Приближайся к мечтам в удобном для тебя формате</li>
+</ul>
+</div>
+</section>
+
+<!-- МУГАЛИМДЕР -->
+<section id="teachers" class="section">
+<div class="section-title">
+<p class="eyebrow">НАША КОМАНДА</p>
+<h2 class="ff">Наши преподаватели</h2>
+</div>
+
+<div class="cards">
+
+<article class="card">
+<img src="pre 1.jpg" alt="Турдиев Дастан">
+<div class="card-content">
+<span class="tag">Директор</span>
+<h3>Турдиев Дастан</h3>
+<p>Директор образовательного центра GAMMA.</p>
+</div>
+</article>
+
+<article class="card">
+<img src="pre 2.jpg" alt="Преподаватели математики">
+<div class="card-content">
+<span class="tag">Математика</span>
+<h3>Рахматилло уулу Шайлообек</h3>
+<p>Абдукарим кызы Айсалкын</p>
+<p>Каждая решённая задача — маленькая победа.</p>
+</div>
+</article>
+
+<article class="card">
+<img src="pre 3.jpg" alt="Преподаватели кыргызского языка">
+<div class="card-content">
+<span class="tag">Кыргызский язык</span>
+<h3>Замирбек кызы Мырзагул</h3>
+<p>Бабырбек уулу Бексултан</p>
+<p>Знание языка открывает новые возможности.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- ЖЫЙЫНТЫКТАР -->
+<section id="results" class="section soft-section">
+<div class="section-title">
+    <h2 class="ff">Результаты наших учеников</h2>
+<img src="kollaj.jpg" alt="Преподаватели кыргызского языка">
+<p class="eyebrow">ДОСТИЖЕНИЯ</p>
+<p>Наши достижения.</p>
+</div>
+
+<!-- РАСПИСАНИЕ -->
+<section id="schedule" class="section">
+<div class="section-title">
+<p class="eyebrow">РАСПИСАНИЕ</p>
+<h2 class="ff">Расписание занятий</h2>
+</div>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+<th>Программа</th>
+<th>Дни</th>
+<th>Время</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Подготовка к ЖРТ</td>
+<td>Уточняется</td>
+<td>Уточняется</td>
+</tr>
+<tr>
+<td>Иностранные языки</td>
+<td>Уточняется</td>
+<td>Уточняется</td>
+</tr>
+<tr>
+<td>Дополнительное образование</td>
+<td>Уточняется</td>
+<td>Уточняется</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- ЦЕНЫ -->
+<section class="section soft-section" id="pricing">
+<div class="section-title">
+<p class="eyebrow">СТОИМОСТЬ</p>
+<h2 class="ff">Цены и оплата</h2>
+<p>Уточните стоимость выбранной программы у администратора.</p>
+<a href="#signup" class="yellow-btn">Узнать стоимость</a>
+</div>
+</section>
+
+<!-- ЖРТ ТЕСТ -->
+<section id="jrt" class="section dark-section">
+<div class="jrt-container">
+
+<div>
+<p class="eyebrow">ПОДГОТОВКА К ЖРТ</p>
+<h2 class="ff">Сколько дней осталось до ЖРТ?</h2>
+<div id="countdown" class="countdown">Укажите дату экзамена</div>
+</div>
+
+<div class="quiz-box">
+<h2 class="ff">Мини ЖРТ-тест</h2>
+<p>Ответьте на 10 вопросов и проверьте свои знания.</p>
+
+<div id="quizQuestion">Готовы начать тест?</div>
+<div id="quizAnswers"></div>
+
+<button id="quizStart" class="yellow-btn">Начать тест</button>
+<button id="quizNext" class="outline-btn hidden">Следующий вопрос</button>
+
+<div id="quizResult"></div>
+</div>
+
+</div>
+</section>
+
+<!-- ГАЛЕРЕЯ -->
+<section id="gallery" class="section">
+<div class="section-title">
+<p class="eyebrow">GAMMA</p>
+<h2 class="ff">Мы</h2>
+</div>
+
+<div class="gallery">
+<img src="my1.jpg" alt="Занятия">
+<img src="my2.jpg" alt="Обучение">
+<img src="my3.jpg" alt="Ученики">
+<img src="my4.jpg" alt="Центр GAMMA">
+</div>
+</section>
+
+<!-- ЖАҢЫЛЫКТАР -->
+<section id="news" class="section soft-section">
+<div class="section-title">
+<p class="eyebrow">НОВОСТИ</p>
+<h2 class="ff">Новости и акции</h2>
+</div>
+
+<div class="cards">
+<div class="info-card">
+<span class="tag">Новости</span>
+<h3>Подготовка к ЖРТ</h3>
+<p>Информация о сроках регистрации и курсах.</p>
+</div>
+
+<div class="info-card">
+<span class="tag">Акция</span>
+<h3>Бесплатный пробный урок</h3>
+<p>Запишитесь на пробное занятие.</p>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section">
+<div class="section-title">
+<p class="eyebrow">FAQ</p>
+<h2 class="ff">Частые вопросы</h2>
+</div>
+
+<details>
+<summary>Сколько длится обучение?</summary>
+<p>В зависимости от выбранной программы.(от 3 месяцев до 12)</p>
+</details>
+
+<details>
+<summary>Есть ли пробный урок?</summary>
+<p>Да, оставьте заявку, чтобы уточнить время.</p>
+</details>
+
+<details>
+<summary>Сколько учеников в группе?</summary>
+<p>Количество учеников уточняется у администратора.(8-25)</p>
+</details>
+
+<details>
+<summary>Как узнать стоимость?</summary>
+<p>Оставьте заявку через форму или WhatsApp.</p>
+</details>
+</section>
+
+<!-- ЗАПИСЬ -->
+<section id="signup" class="section soft-section">
+<div class="signup-container">
+
+<div>
+<p class="eyebrow">ЗАПИСЬ</p>
+<h2 class="ff">Запишитесь на занятие</h2>
+<p>Заполните форму, и мы свяжемся с вами.</p>
+
+<a class="yellow-btn"
+href="https://wa.me/996773440040?text=Саламатсызбы%2C%20GAMMA%20борборуна%20жазылгым%20келет."
+target="_blank">
+WhatsApp
+</a>
+</div>
+
+<form id="signupForm">
+<label>
+Имя
+<input type="text" name="name" placeholder="Ваше имя" required>
+</label>
+
+<label>
+Телефон
+<input type="tel" name="phone" placeholder="+996 XXX XXX XXX" required>
+</label>
+
+<label>
+Класс / возраст
+<input type="text" name="grade" placeholder="Например: 9 класс" required>
+</label>
+
+<label>
+Программа
+<select name="program" required>
+<option value="">Выберите программу</option>
+<option>Подготовка к ОРТ / ЖРТ</option>
+<option>Иностранные языки</option>
+<option>Дополнительное образование</option>
+<option>Пробный урок</option>
+</select>
+</label>
+
+<button type="submit" class="yellow-btn">Отправить заявку</button>
+<p class="form-note">После нажатия откроется WhatsApp с заполненным сообщением.</p>
+</form>
+
+</div>
+</section>
+
+<!-- БАЙЛАНЫШ -->
+<section id="contacts" class="section">
+<div class="contacts-container">
+
+<div>
+<p class="eyebrow">КОНТАКТЫ</p>
+<h2 class="ff">Давайте начнём</h2>
+
+<p><b>Адрес:</b> г. Манас, ул. Курманбек Баатыр, 104</p>
+<p><b>Телефон:</b> <a href="tel:+996773440040">+996 773 440 040</a></p>
+<p><b>Instagram:</b>
+<a href="https://www.instagram.com/gamma_jalalabad/" target="_blank">@gamma_jalalabad</a>
+</p>
+<p><b>Telegram:</b>
+<a href="https://t.me/results_gamma_zhalalabad" target="_blank">GAMMA Telegram</a>
+</p>
+<p><b>Время работы:</b> Пн–Сб: 08:00–17:00</p>
+
+<a href="https://wa.me/996773440040" class="yellow-btn" target="_blank">WhatsApp</a>
+</div>
+
+<div class="map-card">
+<h3 class="ff">Как нас найти?</h3>
+<iframe
+title="GAMMA карта"
+src="https://www.google.com/maps?q=Курманбек%20Баатыр%20104%20Манас%20Кыргызстан&output=embed"
+loading="lazy">
+</iframe>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Курманбек+Баатыр+104+Манас+Кыргызстан" target="_blank">
+Открыть Google Maps
+</a>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<h2 class="ff">GAMMA</h2>
+<p>Центр образования</p>
+
+<div class="socials">
+<a href="https://www.instagram.com/gamma_jalalabad/" target="_blank">Instagram</a>
+<a href="https://t.me/results_gamma_zhalalabad" target="_blank">Telegram</a>
+<a href="https://wa.me/996773440040" target="_blank">WhatsApp</a>
+</div>
+
+<p>© 2026 GAMMA. Все права защищены.</p>
+</footer>
+
+<button id="toTop" aria-label="Наверх">↑</button>
+
+<script src="script.js"></script>
+</head>
+
+<body>
+
+</html>
